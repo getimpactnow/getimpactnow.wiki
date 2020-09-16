@@ -17,7 +17,4 @@ Profession: Representative
 
 Gregor wants to engage with his citizens and seeks opportunities to increase citizen participation to gain their input and early buy-in. He loves to communicate with citizens and wants to better understand their needs and respond to requests to make regional politics truly citizen-centric. 
 
-Lobbyist: 
-
-
 Institution: 
