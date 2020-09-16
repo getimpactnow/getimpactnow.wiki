@@ -1,6 +1,6 @@
-Citizen: Clara Müller \n
-Age: 32 \n
-Profession: Project Manager \n
+Citizen: Clara Müller 
+Age: 32 
+Profession: Project Manager 
 
 Clara wants to actively participate in her council's politics and engage with decision makers and people in her community on issues that matter to her. Clara is dissatisfied with the intransparent, slow and stiff political decision-making processes and therefore often loses motivation and interest.
 
