@@ -10,7 +10,7 @@ We want to provide a space for transparent debate on political issues that matte
 
 We plan to realise this by: 
 
-1. 
+1. Enabling users to create new issues for debate and discuss these through pro and contra arguments. 
 2. 
 3. 
 
