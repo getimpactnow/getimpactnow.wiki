@@ -1,13 +1,13 @@
-Citizen: Clara Müller 
-Age: 32 
+Citizen: Clara Müller ; 
+Age: 32 ;
 Profession: Project Manager 
 
 Clara wants to actively participate in her council's politics and engage with decision makers and people in her community on issues that matter to her. Clara is dissatisfied with the intransparent, slow and stiff political decision-making processes and therefore often loses motivation and interest.
 
 
-Citizen: Paul Schmidt 
-Age: 46 
-Profession: Teacher 
+Citizen: Paul Schmidt; 
+Age: 46; 
+Profession: Teacher;  
 
 Paul wants to debate with other citizens with different political opinions and outlooks. He is frustrated with social media, as he does not feel able to have respectful, constructive and open debates on these platforms. Misinformation and fake news are an issue for him and he wants to be able to establish the source of an argument. 
 
