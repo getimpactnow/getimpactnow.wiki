@@ -11,10 +11,8 @@ We want to provide a space for transparent debate on political issues that matte
 We plan to realise this by: 
 
 1. Enabling users to create new issues for debate and discuss these through pro and contra arguments. 
-2. 
-3. 
-
-### Current State and Roadmap 
-
+2. Facilitating the transparent exchange between citizens and institutions. 
+3. Providing institutions with a platform to inform and engage citizens in their decision-making processes and obtain their input. 
+4. Enabling citizens to contribute to and potentially even vote for local or regional matters. 
 
 Simon, J., Bass, T., Boelman, V. and Mulgan, G. (2017). Digital Democracy - The tools transforming political engagement. Last viewed: 16th September 2020. https://media.nesta.org.uk/documents/digital_democracy.pdf 
